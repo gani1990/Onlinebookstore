@@ -26,7 +26,7 @@ stages{
 
  stage("Checkout from SCM"){
       steps{
-      git branch: 'main', credentialsId: 'github', url: 'https://github.com/gani1990/spc-working/'
+      git branch: 'main', credentialsId: 'github', url: 'https://github.com/gani1990/Onlinebookstore'
        }
     }
 
